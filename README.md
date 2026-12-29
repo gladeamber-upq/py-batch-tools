@@ -8,6 +8,7 @@ standard library, except `img-resize` which needs Pillow.
 | `batch_rename.py` | Rename files with a regex, with a preview before anything is touched |
 | `dedupe_files.py` | Find duplicate files by SHA-256 and move the extras into `duplicates/` |
 | `img_resize.py` | Resize images to a bounding box, keeping the aspect ratio |
+| `find_large.py` | List the biggest files under a directory, skipping build folders |
 
 ## Install
 
